@@ -1,0 +1,36 @@
+nirf_id,name,city,state,rank,nirf_score,ug4_students,graduates,placed,higher_studies,median_salary,seats_2020,seats_2023
+IR-O-U-0234,Manipal Academy of Higher Education,Manipal,Karnataka,3,69.25,12765,2832,1650,591,800000,3171,3591
+IR-O-U-0391,BITS Pilani,Pilani,Rajasthan,7,67.24,10777,2883,2554,310,1770000,2938,2112
+IR-O-U-0436,Amrita Vishwa Vidyapeetham,Coimbatore,Tamil Nadu,8,67.05,15896,2843,1645,491,700000,2400,4806
+IR-O-U-0473,SRM Institute of Science and Technology,Chennai,Tamil Nadu,11,65.26,37775,8022,7302,502,620000,8400,11790
+IR-O-I-1441,Saveetha Institute of Medical and Technical Sciences,Chennai,Tamil Nadu,13,65.04,9703,1693,1442,251,430000,2240,3570
+IR-O-U-0490,Vellore Institute of Technology,Vellore,Tamil Nadu,14,64.64,35957,5964,4031,1255,899000,7500,8190
+IR-O-U-0363,Siksha 'O' Anusandhan,Bhubaneswar,Odisha,15,63.14,12597,2471,2218,237,600000,2480,3850
+IR-O-U-0356,Kalinga Institute of Industrial Technology,Bhubaneswar,Odisha,17,62.87,14064,3611,3513,98,970000,3420,3420
+IR-O-U-0747,Chandigarh University,Mohali,Punjab,19,61.27,15481,3382,2669,713,750000,3640,4461
+IR-O-U-0497,Amity University,Gautam Budh Nagar,Uttar Pradesh,22,59.68,9770,2542,1167,349,500000,2400,3055
+IR-O-U-0329,Symbiosis International,Pune,Maharashtra,24,59.16,6680,815,438,47,778645,930,2986
+IR-O-I-1480,Thapar Institute of Engineering and Technology,Patiala,Punjab,26,58.87,10095,2082,1708,152,1000000,2395,2500
+IR-O-U-0020,Koneru Lakshmaiah Education Foundation (KL University),Vaddeswaram,Andhra Pradesh,26,58.87,12857,2674,1854,778,852000,3180,3510
+IR-O-U-0458,Kalasalingam Academy of Research and Education,Krishnan Koil,Tamil Nadu,28,58.37,7653,1593,1422,84,575000,1590,2583
+IR-O-U-0476,SASTRA,Thanjavur,Tamil Nadu,29,58.06,9271,1920,1684,134,760000,2090,2655
+IR-O-U-0379,Lovely Professional University,Phagwara,Punjab,31,57.77,23367,5150,4417,400,740000,5610,6000
+IR-O-U-0564,UPES,Dehradun,Uttarakhand,45,54.44,7637,1485,1260,18,650000,1525,2710
+IR-O-U-0555,Graphic Era University,Dehradun,Uttarakhand,48,53.92,4946,1072,662,73,650000,1145,1500
+IR-O-N-10,SVKM's NMIMS,Mumbai,Maharashtra,52,52.54,2201,400,251,128,770000,380,620
+IR-O-U-0474,Sathyabama Institute of Science and Technology,Chennai,Tamil Nadu,53,52.52,11936,3122,2927,194,630000,3090,3210
+IR-O-U-0642,Shiv Nadar University,Gautam Buddha Nagar,Uttar Pradesh,57,52.18,2746,687,408,142,1262000,605,705
+IR-O-U-0749,Manipal University Jaipur,Jaipur,Rajasthan,58,51.57,9265,1664,1350,192,750000,1500,3402
+IR-O-I-1361,Bharati Vidyapeeth,Pune,Maharashtra,59,51.37,4755,1030,940,70,530000,1335,1295
+IR-O-U-0223,Jain University,Bengaluru,Karnataka,62,50.95,4735,891,649,211,780000,1260,1320
+IR-O-U-0217,Christ University,Bengaluru,Karnataka,63,50.92,2913,524,371,119,575500,1000,840
+IR-O-U-0389,Banasthali Vidyapith,Banasthali,Rajasthan,66,50.65,5003,1041,941,90,610000,1280,1750
+IR-O-U-0190,Shoolini University,Solan,Himachal Pradesh,69,50.16,2193,337,125,51,384000,425,765
+IR-O-U-0043,Vignan's Foundation for Science Technology and Research,Guntur,Andhra Pradesh,70,50.06,7989,1594,811,753,696000,1830,2580
+IR-O-U-0446,Bharath Institute of Higher Education and Research,Chennai,Tamil Nadu,76,49.59,11403,3047,2833,214,950000,3120,3120
+IR-O-U-0373,Chitkara University,Rajpura,Punjab,78,49.32,11510,2351,1712,452,850000,2710,3240
+IR-O-U-0239,NITTE,Mangaluru,Karnataka,80,49.26,5185,298,184,34,188000,298,2438
+IR-O-U-0168,Maharishi Markandeshwar,Ambala,Haryana,85,49.07,4846,786,396,68,336000,1065,1500
+IR-O-U-0541,Sharda University,Greater Noida,Uttar Pradesh,87,49.00,7363,806,530,55,460000,1502,3030
+IR-O-U-0011,GITAM,Visakhapatnam,Andhra Pradesh,88,48.79,17894,3646,2397,375,480000,4900,4930
+IR-O-U-0169,Manav Rachna International Institute of Research and Studies,Faridabad,Haryana,96,47.30,2643,491,386,50,480000,630,840

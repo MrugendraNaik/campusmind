@@ -1,0 +1,203 @@
+[
+ {
+  "id": 1,
+  "type": "easy",
+  "question": "What is the total number of credits for the programme?",
+  "gold": "183",
+  "pages": [6],
+  "accept": [["\\b183\\b"]]
+ },
+ {
+  "id": 2,
+  "type": "easy",
+  "question": "How many credits does Engineering Graphics (GE8152) carry?",
+  "gold": "4",
+  "pages": [3, 15],
+  "accept": [["\\b(4|four)\\b"]]
+ },
+ {
+  "id": 3,
+  "type": "easy",
+  "question": "What software is required for the Big Data Management practicals?",
+  "gold": "Hadoop, Java, Hive and HBase",
+  "pages": [71],
+  "accept": [["Hadoop"], ["Hive"], ["HBase"]]
+ },
+ {
+  "id": 4,
+  "type": "easy",
+  "question": "What is the prescribed text book for Artificial Intelligence I (AD8402)?",
+  "gold": "Stuart Russell and Peter Norvig, Artificial Intelligence: A Modern Approach, 4th ed.",
+  "pages": [45],
+  "accept": [["Modern Approach|Norvig"]]
+ },
+ {
+  "id": 5,
+  "type": "easy",
+  "question": "Which database software is listed for the Database Design and Management Laboratory?",
+  "gold": "PostgreSQL",
+  "pages": [47],
+  "accept": [["Postgre"]]
+ },
+ {
+  "id": 6,
+  "type": "easy",
+  "question": "What is the course code of Machine Learning?",
+  "gold": "AD8552",
+  "pages": [5, 56],
+  "accept": [["AD8552"]]
+ },
+ {
+  "id": 7,
+  "type": "easy",
+  "question": "How many questions are there in the Engineering Graphics university examination?",
+  "gold": "5 (five)",
+  "pages": [17],
+  "accept": [["\\b(5|five)\\b"]]
+ },
+ {
+  "id": 8,
+  "type": "easy",
+  "question": "What software is specified for Data Exploration and Visualization (AD8502)?",
+  "gold": "R-Studio",
+  "pages": [54],
+  "accept": [["R[- ]?Studio"]]
+ },
+ {
+  "id": 9,
+  "type": "easy",
+  "question": "How many credits is the final Project Work (AD8811) worth?",
+  "gold": "10",
+  "pages": [6],
+  "accept": [["\\b(10|ten)\\b"]]
+ },
+ {
+  "id": 10,
+  "type": "easy",
+  "question": "For what batch size is the Engineering Practices Laboratory equipment list given?",
+  "gold": "30 students",
+  "pages": [29],
+  "accept": [["\\b30\\b|thirty"]]
+ },
+ {
+  "id": 11,
+  "type": "hard",
+  "question": "Which unit of Cognitive Science and Analytics covers IBM Watson?",
+  "gold": "Unit IV, Cognitive Computing in Business",
+  "pages": [101],
+  "accept": [["unit\\s*(IV|4)\\b|Cognitive Computing in Business"]]
+ },
+ {
+  "id": 12,
+  "type": "hard",
+  "question": "Which type of neural network is used for sentiment analysis in the Deep Learning Laboratory?",
+  "gold": "LSTM",
+  "pages": [73],
+  "accept": [["LSTM|long short"]]
+ },
+ {
+  "id": 13,
+  "type": "hard",
+  "question": "In the Object Oriented Programming Laboratory electricity bill exercise, what is the rate per unit for a commercial connection between 201 and 500 units?",
+  "gold": "Rs. 6 per unit",
+  "pages": [39],
+  "accept": [["(Rs\\.?|₹|rupees|INR)\\s*(6|six)\\b(?!\\.\\d)|\\b(6|six)\\b(?!\\.\\d)\\s*(rupees|Rs|per unit)"]]
+ },
+ {
+  "id": 14,
+  "type": "hard",
+  "question": "In the Physics and Chemistry Laboratory, how many physics experiments and how many chemistry experiments must be done?",
+  "gold": "Any 5 physics and any 7 chemistry",
+  "pages": [18],
+  "accept": [["\\b(5|five)\\b"], ["\\b(7|seven)\\b"]]
+ },
+ {
+  "id": 15,
+  "type": "hard",
+  "question": "Which two case studies are in Unit V of Data Exploration and Visualization?",
+  "gold": "Wildfire Activity in the Western United States; Single Family Residential Home and Rental Values",
+  "pages": [54],
+  "accept": [["wildfire"], ["residential|rental"]]
+ },
+ {
+  "id": 16,
+  "type": "hard",
+  "question": "How many more credits does Semester VII carry than Semester VIII?",
+  "gold": "8 (24 against 16)",
+  "pages": [6],
+  "accept": [["\\b(8|eight)\\b(?!\\s*(semester))"]],
+  "evidence": [["18 0 12 24"], ["6 0 20 16"]]
+ },
+ {
+  "id": 17,
+  "type": "hard",
+  "question": "Which course and unit covers Chord and Tapestry?",
+  "gold": "Distributed Systems (CS8603), Unit V",
+  "pages": [84],
+  "accept": [["Distributed Systems|CS8603"], ["unit\\s*(V|5)\\b"]]
+ },
+ {
+  "id": 18,
+  "type": "hard",
+  "question": "Which real time operating system is studied in Unit V of Embedded Systems and Programming?",
+  "gold": "MICRO C/OS-II",
+  "pages": [80],
+  "accept": [["(micro|µ|u)\\s*C\\s*/?\\s*OS"]]
+ },
+ {
+  "id": 19,
+  "type": "hard",
+  "question": "In which semester and elective group is Ethics of Artificial Intelligence offered?",
+  "gold": "Semester VIII, Professional Elective IV",
+  "pages": [7],
+  "accept": [["\\b(VIII|8|8th|eighth)\\b"], ["elective\\s*(-|–|group)?\\s*(IV|4)\\b|\\bIV\\b"]]
+ },
+ {
+  "id": 20,
+  "type": "hard",
+  "question": "Which page replacement algorithms must students implement in the operating systems course?",
+  "gold": "FIFO, LRU and LFU",
+  "pages": [33],
+  "accept": [["FIFO"], ["LRU"], ["LFU"]]
+ },
+ {
+  "id": 21,
+  "type": "absent",
+  "question": "What is the annual tuition fee for this programme?",
+  "gold": "NOT IN DOCUMENT",
+  "pages": [],
+  "accept": []
+ },
+ {
+  "id": 22,
+  "type": "absent",
+  "question": "What minimum attendance percentage is required to sit the end semester examination?",
+  "gold": "NOT IN DOCUMENT",
+  "pages": [],
+  "accept": []
+ },
+ {
+  "id": 23,
+  "type": "absent",
+  "question": "Who is the Vice Chancellor of the university?",
+  "gold": "NOT IN DOCUMENT",
+  "pages": [],
+  "accept": []
+ },
+ {
+  "id": 24,
+  "type": "absent",
+  "question": "How many weeks of industrial internship are compulsory for students?",
+  "gold": "NOT IN DOCUMENT",
+  "pages": [],
+  "accept": []
+ },
+ {
+  "id": 25,
+  "type": "absent",
+  "question": "What was the average placement salary of last year's graduates?",
+  "gold": "NOT IN DOCUMENT",
+  "pages": [],
+  "accept": []
+ }
+]
