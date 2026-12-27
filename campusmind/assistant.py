@@ -7,7 +7,7 @@ from . import chunking, llm, retrieval
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF = ROOT / "data" / "anna_university_btech_aids_r2017.pdf"
-DEFAULT_MODEL = "qwen2.5:1.5b"
+DEFAULT_MODEL = "llama3.2:3b"
 REFUSAL = "NOT IN DOCUMENT"
 SYSTEM = (
     "You answer questions about a university syllabus. Use only the passages given. "
